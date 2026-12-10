@@ -1438,6 +1438,7 @@ body[class*="elementor-kit-"] { background-color: var(--paper); color: var(--ink
 body.pg-contacts .map-wrap { position: relative; overflow: hidden; }
 body.pg-contacts .map-wrap .map-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: saturate(.85); }
 body.pg-contacts .map-wrap .map-label, body.pg-contacts .map-wrap .map-open { z-index: 2; }
+.site-foot .brand-name span { white-space: nowrap; }
 
 /* Звичайні сторінки (не з Elementor) і 404 */
 .page-plain { padding: 72px 0 96px; }
@@ -1449,6 +1450,20 @@ body.pg-contacts .map-wrap .map-label, body.pg-contacts .map-wrap .map-open { z-
 .lang-switch--trp .trp-language-switcher, .lang-switch--trp .trp-ls-shortcode-current-language { border: 0; background: transparent; }
 
 /* Логотип замовника (орел, гори, сонце); слово ВЕРШИНА — у кольорі сайту */
-.brand-logo { width: 84px; height: auto; aspect-ratio: 360 / 210; object-fit: contain; }
-.site-foot .brand-logo { width: 96px; }
-@media (max-width: 560px) { .brand-logo { width: 64px; } }
+.brand-logo { width: 92px; height: auto; aspect-ratio: 400 / 229; object-fit: contain; background: #fff; border-radius: 12px; padding: 3px; box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 0 0 1px rgba(0,0,0,.04); }
+.site-foot .brand-logo { width: 104px; box-shadow: none; }
+@media (max-width: 560px) { .brand-logo { width: 70px; border-radius: 10px; } }
+
+/* Звичайні сторінки (не з Elementor) і 404 */
+.page-plain { padding: 72px 0 96px; }
+.page-plain h1 { font-size: clamp(32px, 4vw, 56px); margin: 12px 0 24px; }
+.page-plain .entry { max-width: 72ch; }
+.page-plain .entry a { color: var(--blue); text-decoration: underline; }
+.screen-reader-text { position: absolute; left: -9999px; }
+.screen-reader-text:focus { left: 16px; top: 16px; z-index: 100; background: var(--ink); color: var(--cream-2); padding: 10px 14px; border-radius: 8px; }
+.lang-switch--trp .trp-language-switcher, .lang-switch--trp .trp-ls-shortcode-current-language { border: 0; background: transparent; }
+
+/* Логотип замовника (орел, гори, сонце); слово ВЕРШИНА — у кольорі сайту */
+.brand-logo { width: 92px; height: auto; aspect-ratio: 400 / 229; object-fit: contain; background: #fff; border-radius: 12px; padding: 3px; box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 0 0 1px rgba(0,0,0,.04); }
+.site-foot .brand-logo { width: 104px; box-shadow: none; }
+@media (max-width: 560px) { .brand-logo { width: 70px; border-radius: 10px; } }
