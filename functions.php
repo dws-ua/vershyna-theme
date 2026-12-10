@@ -6,7 +6,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'VRSH_VER', '1.1.0' );
+define( 'VRSH_VER', '1.1.1' );
 define( 'VRSH_PHONE', '+38 063 563 00 30' );
 define( 'VRSH_PHONE_TEL', '+380635630030' );
 

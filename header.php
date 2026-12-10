@@ -40,7 +40,7 @@ if ( ! defined( 'ABSPATH' ) ) {
         <img class="brand-logo" src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/img/logo-mark.webp" width="360" height="210" alt="">
         <span class="brand-name">
           <b>ВЕРШИНА</b>
-          <span>Початкова школа · Бровари</span>
+          <span>Приватна школа · Бровари</span>
         </span>
       </a>
 

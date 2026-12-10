@@ -1434,6 +1434,11 @@ body.pg-contacts .info-card h3 { overflow-wrap: anywhere; }
 /* Глобальний стиль Elementor (кіт) не перебиває тло теми */
 body[class*="elementor-kit-"] { background-color: var(--paper); color: var(--ink); }
 
+/* Справжня карта Google на сторінці «Контакти» */
+body.pg-contacts .map-wrap { position: relative; overflow: hidden; }
+body.pg-contacts .map-wrap .map-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: saturate(.85); }
+body.pg-contacts .map-wrap .map-label, body.pg-contacts .map-wrap .map-open { z-index: 2; }
+
 /* Звичайні сторінки (не з Elementor) і 404 */
 .page-plain { padding: 72px 0 96px; }
 .page-plain h1 { font-size: clamp(32px, 4vw, 56px); margin: 12px 0 24px; }

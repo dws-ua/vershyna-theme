@@ -8,7 +8,7 @@
           <img class="brand-logo" src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/img/logo-mark.webp" width="360" height="210" alt="">
           <span class="brand-name">
             <b>ВЕРШИНА</b>
-            <span>Початкова школа · Бровари</span>
+            <span>Приватна школа · Бровари</span>
           </span>
         </a>
         <p>Безпечне християнське середовище для всебічного розвитку. З нами діти полюбляють навчатись і вірять у себе.</p>
@@ -38,7 +38,7 @@
         <span style="font-size: 13px; color: rgba(246,239,224,.55);">Оксана Анатоліївна</span>
         <ul style="margin-top: 18px;">
           <li><a href="mailto:hello@vershyna.school">hello@vershyna.school</a></li>
-          <li><a href="/kontakty/">м. Бровари · адреса і карта →</a></li>
+          <li><a href="/kontakty/">м. Бровари, вул. Переяславський шлях, 17 →</a></li>
         </ul>
         <div class="util-socials" style="margin-top: 16px;">
           <a href="#" aria-label="Facebook"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.27c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99A10 10 0 0 0 22 12Z"/></svg></a>
