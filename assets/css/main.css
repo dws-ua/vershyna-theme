@@ -1431,6 +1431,9 @@ body.pg-contacts .info-card h3 { overflow-wrap: anywhere; }
   .hero h1 .pre .dot { margin: 0 8px 2px; }
 }
 
+/* Глобальний стиль Elementor (кіт) не перебиває тло теми */
+body[class*="elementor-kit-"] { background-color: var(--paper); color: var(--ink); }
+
 /* Звичайні сторінки (не з Elementor) і 404 */
 .page-plain { padding: 72px 0 96px; }
 .page-plain h1 { font-size: clamp(32px, 4vw, 56px); margin: 12px 0 24px; }
