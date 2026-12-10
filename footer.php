@@ -5,10 +5,10 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="brand" href="<?php echo esc_url( home_url( '/' ) ); ?>">
-          <svg class="brand-logo" viewBox="0 0 200 130" fill="currentColor"><use href="#vershyna-logo"/></svg>
+          <img class="brand-logo" src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/img/logo-mark.webp" width="360" height="210" alt="">
           <span class="brand-name">
             <b>ВЕРШИНА</b>
-            <span>Приватний ліцей · Бровари</span>
+            <span>Початкова школа · Бровари</span>
           </span>
         </a>
         <p>Безпечне християнське середовище для всебічного розвитку. З нами діти полюбляють навчатись і вірять у себе.</p>
@@ -48,7 +48,7 @@
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© <?php echo esc_html( gmdate( 'Y' ) ); ?> ПЛ "Вершина" · Усі права застережено</span>
+      <span>© <?php echo esc_html( gmdate( 'Y' ) ); ?> Школа "Вершина" · Усі права застережено</span>
       <span class="script">Тільки вгору!</span>
     </div>
   </div>

@@ -6,7 +6,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'VRSH_VER', '1.0.1' );
+define( 'VRSH_VER', '1.1.0' );
 define( 'VRSH_PHONE', '+38 063 563 00 30' );
 define( 'VRSH_PHONE_TEL', '+380635630030' );
 
@@ -162,3 +162,10 @@ function vrsh_handle_lead() {
 }
 add_action( 'wp_ajax_vrsh_lead', 'vrsh_handle_lead' );
 add_action( 'wp_ajax_nopriv_vrsh_lead', 'vrsh_handle_lead' );
+
+/* Іконка сайту з логотипа, поки в налаштуваннях не задано власну */
+add_action( 'wp_head', function () {
+	if ( ! has_site_icon() ) {
+		printf( '<link rel="icon" type="image/webp" href="%s">' . "\n", esc_url( get_template_directory_uri() . '/assets/img/logo-mark.webp' ) );
+	}
+}, 3 );

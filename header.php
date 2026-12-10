@@ -37,12 +37,10 @@ if ( ! defined( 'ABSPATH' ) ) {
     <!-- Головна нав -->
     <nav class="main-nav">
       <a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="brand" aria-label="ВЕРШИНА — на головну">
-        <svg class="brand-logo" viewBox="0 0 200 130" fill="currentColor" aria-hidden="true">
-          <use href="#vershyna-logo"/>
-        </svg>
+        <img class="brand-logo" src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/img/logo-mark.webp" width="360" height="210" alt="">
         <span class="brand-name">
           <b>ВЕРШИНА</b>
-          <span>Приватний ліцей · Бровари</span>
+          <span>Початкова школа · Бровари</span>
         </span>
       </a>
 
